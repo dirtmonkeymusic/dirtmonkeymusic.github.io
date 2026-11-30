@@ -24,6 +24,7 @@
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
   <link rel="preload" href="/assets/fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/styles.css">
+  <script type="application/ld+json" data-shows-ld>{"@context":"https://schema.org","@graph":[{"@type":"MusicEvent","name":"Dirt Monkey at The Mod Club","startDate":"2026-12-18T21:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","url":"https://dirtmonkey.music/shows/","image":"https://dirtmonkey.music/assets/share-card-2.jpg","performer":{"@type":"MusicGroup","name":"Dirt Monkey","url":"https://dirtmonkey.music/"},"location":{"@type":"Place","name":"The Mod Club","address":{"@type":"PostalAddress","streetAddress":"722 College St","addressLocality":"Toronto","addressRegion":"ON","postalCode":"M6G 1C4","addressCountry":"Canada"}},"offers":{"@type":"Offer","url":"https://www.bandsintown.com/t/1040975581?app_id=058fd24518baf942ef190187dc32fd1e&came_from=267&utm_medium=api&utm_source=public_api&utm_campaign=ticket","availability":"https://schema.org/InStock"}},{"@type":"MusicEvent","name":"Dirt Monkey at Ductwork at SILO Dallas","startDate":"2027-01-14T21:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","url":"https://dirtmonkey.music/shows/","image":"https://dirtmonkey.music/assets/share-card-2.jpg","performer":{"@type":"MusicGroup","name":"Dirt Monkey","url":"https://dirtmonkey.music/"},"location":{"@type":"Place","name":"Ductwork at SILO Dallas","address":{"@type":"PostalAddress","streetAddress":"1340 Manufacturing St","addressLocality":"Dallas","addressRegion":"TX","postalCode":"75207","addressCountry":"United States"}},"offers":{"@type":"Offer","url":"https://www.bandsintown.com/t/1040485728?app_id=058fd24518baf942ef190187dc32fd1e&came_from=267&utm_medium=api&utm_source=public_api&utm_campaign=ticket","availability":"https://schema.org/InStock"}},{"@type":"MusicEvent","name":"Dirt Monkey at The Intersection","startDate":"2027-01-16T21:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","url":"https://dirtmonkey.music/shows/","image":"https://dirtmonkey.music/assets/share-card-2.jpg","performer":{"@type":"MusicGroup","name":"Dirt Monkey","url":"https://dirtmonkey.music/"},"location":{"@type":"Place","name":"The Intersection","address":{"@type":"PostalAddress","streetAddress":"133 Cesar E. Chavez Ave SW","addressLocality":"Grand Rapids","addressRegion":"MI","postalCode":"49503","addressCountry":"United States"}},"offers":{"@type":"Offer","url":"https://www.bandsintown.com/t/1040865021?app_id=058fd24518baf942ef190187dc32fd1e&came_from=267&utm_medium=api&utm_source=public_api&utm_campaign=ticket","availability":"https://schema.org/InStock"}},{"@type":"MusicEvent","name":"Dirt Monkey at Galaxie Covington","startDate":"2027-02-26T22:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","url":"https://dirtmonkey.music/shows/","image":"https://dirtmonkey.music/assets/share-card-2.jpg","performer":{"@type":"MusicGroup","name":"Dirt Monkey","url":"https://dirtmonkey.music/"},"location":{"@type":"Place","name":"Galaxie Covington","address":{"@type":"PostalAddress","streetAddress":"815 Madison Ave","addressLocality":"Covington","addressRegion":"KY","postalCode":"41011","addressCountry":"United States"}},"offers":{"@type":"Offer","url":"https://www.bandsintown.com/t/1040727706?app_id=058fd24518baf942ef190187dc32fd1e&came_from=267&utm_medium=api&utm_source=public_api&utm_campaign=ticket","availability":"https://schema.org/InStock"}},{"@type":"MusicEvent","name":"Dirt Monkey at Galaxie Louisville","startDate":"2027-02-27T22:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","url":"https://dirtmonkey.music/shows/","image":"https://dirtmonkey.music/assets/share-card-2.jpg","performer":{"@type":"MusicGroup","name":"Dirt Monkey","url":"https://dirtmonkey.music/"},"location":{"@type":"Place","name":"Galaxie Louisville","address":{"@type":"PostalAddress","streetAddress":"732 E Market St","addressLocality":"Louisville","addressRegion":"KY","postalCode":"40202","addressCountry":"United States"}},"offers":{"@type":"Offer","url":"https://www.bandsintown.com/t/1040726593?app_id=058fd24518baf942ef190187dc32fd1e&came_from=267&utm_medium=api&utm_source=public_api&utm_campaign=ticket","availability":"https://schema.org/InStock"}}]}</script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -57,7 +58,7 @@
           <div class="bit-text">
             <h2 class="bit-name">Dirt Monkey</h2>
             <p class="bit-followers" data-bit-followers>Tour dates from Bandsintown</p>
-            <p class="bit-count" data-bit-count>4 upcoming shows</p>
+            <p class="bit-count" data-bit-count>5 upcoming shows</p>
           </div>
         </div>
         <p class="bit-follow-wrap">
@@ -67,56 +68,81 @@
         <h2 class="gigs-heading" id="gigs-title">Upcoming shows</h2>
 
         <!--
-          The list loads live from Bandsintown (js/shows.js). The dates below are the
-          fallback, shown when Bandsintown cannot be reached. EDIT them here.
-          data-show-date is the show day and data-show-tz is the city's time zone.
-          A fallback show drops off at 6 AM the morning after.
+          The list loads live from Bandsintown (js/shows.js). The dates below are
+          what search engines and link previews see, and the fallback when
+          Bandsintown cannot be reached. Do not edit them by hand: a GitHub Action
+          (.github/workflows/sync-shows.yml) rewrites everything between the
+          BANDSINTOWN markers from Bandsintown every 3 hours. Add or change
+          shows on Bandsintown instead.
         -->
         <ol class="gig-list" aria-labelledby="gigs-title" data-gig-list>
-          <li class="gig" data-show-date="2026-10-31" data-show-tz="America/New_York">
-            <p class="gig-date"><span class="gig-month">Oct</span> <span class="gig-day">31</span> <span class="gig-dow">Sat</span></p>
+          <!-- BANDSINTOWN:START -->
+          <li class="gig" data-show-date="2026-12-18" data-show-tz="America/New_York">
+            <p class="gig-date"><span class="gig-month">Dec</span> <span class="gig-day">18</span> <span class="gig-dow">Fri</span></p>
             <div class="gig-body">
-              <h3 class="gig-venue">Richmond, VA</h3>
-              <p class="gig-city">Venue to be announced</p>
-              <p class="gig-when">Sat, Oct 31, 2026</p>
+              <h3 class="gig-venue">The Mod Club</h3>
+              <p class="gig-city">Toronto, ON</p>
+              <p class="gig-lineup">Dirt Monkey</p>
+              <p class="gig-when">Fri, Dec 18, 2026 · 9:00 PM</p>
               <div class="gig-actions">
-                <span class="btn btn-placeholder gig-tix" aria-disabled="true">Tickets coming soon</span>
+                <a class="btn btn-buy gig-tix" href="https://www.bandsintown.com/t/1040975581?app_id=058fd24518baf942ef190187dc32fd1e&amp;came_from=267&amp;utm_medium=api&amp;utm_source=public_api&amp;utm_campaign=ticket" target="_blank" rel="noopener noreferrer" aria-label="Tickets for Toronto, ON, Dec 18">Tickets</a>
+                <a class="gig-rsvp" href="https://www.bandsintown.com/e/1040975581?app_id=058fd24518baf942ef190187dc32fd1e&amp;came_from=267&amp;utm_medium=api&amp;utm_source=public_api&amp;utm_campaign=event&amp;trigger=rsvp_going" target="_blank" rel="noopener noreferrer" aria-label="RSVP for Toronto, ON, Dec 18">RSVP</a>
               </div>
             </div>
           </li>
-          <li class="gig" data-show-date="2026-11-07" data-show-tz="America/Los_Angeles">
-            <p class="gig-date"><span class="gig-month">Nov</span> <span class="gig-day">7</span> <span class="gig-dow">Sat</span></p>
+          <li class="gig" data-show-date="2027-01-14" data-show-tz="America/Chicago">
+            <p class="gig-date"><span class="gig-month">Jan</span> <span class="gig-day">14</span> <span class="gig-dow">Thu</span></p>
             <div class="gig-body">
-              <h3 class="gig-venue">Sacramento, CA</h3>
-              <p class="gig-city">Venue to be announced</p>
-              <p class="gig-when">Sat, Nov 7, 2026</p>
+              <h3 class="gig-venue">Ductwork at SILO Dallas</h3>
+              <p class="gig-city">Dallas, TX</p>
+              <p class="gig-lineup">Dirt Monkey</p>
+              <p class="gig-when">Thu, Jan 14, 2027 · 9:00 PM</p>
               <div class="gig-actions">
-                <span class="btn btn-placeholder gig-tix" aria-disabled="true">Tickets coming soon</span>
+                <a class="btn btn-buy gig-tix" href="https://www.bandsintown.com/t/1040485728?app_id=058fd24518baf942ef190187dc32fd1e&amp;came_from=267&amp;utm_medium=api&amp;utm_source=public_api&amp;utm_campaign=ticket" target="_blank" rel="noopener noreferrer" aria-label="Tickets for Dallas, TX, Jan 14">Tickets</a>
+                <a class="gig-rsvp" href="https://www.bandsintown.com/e/1040485728?app_id=058fd24518baf942ef190187dc32fd1e&amp;came_from=267&amp;utm_medium=api&amp;utm_source=public_api&amp;utm_campaign=event&amp;trigger=rsvp_going" target="_blank" rel="noopener noreferrer" aria-label="RSVP for Dallas, TX, Jan 14">RSVP</a>
               </div>
             </div>
           </li>
-          <li class="gig" data-show-date="2026-11-08" data-show-tz="America/New_York">
-            <p class="gig-date"><span class="gig-month">Nov</span> <span class="gig-day">8</span> <span class="gig-dow">Sun</span></p>
+          <li class="gig" data-show-date="2027-01-16" data-show-tz="America/New_York">
+            <p class="gig-date"><span class="gig-month">Jan</span> <span class="gig-day">16</span> <span class="gig-dow">Sat</span></p>
             <div class="gig-body">
-              <h3 class="gig-venue">Orlando, FL</h3>
-              <p class="gig-city">Venue to be announced</p>
-              <p class="gig-when">Sun, Nov 8, 2026</p>
+              <h3 class="gig-venue">The Intersection</h3>
+              <p class="gig-city">Grand Rapids, MI</p>
+              <p class="gig-lineup">Dirt Monkey</p>
+              <p class="gig-when">Sat, Jan 16, 2027 · 9:00 PM</p>
               <div class="gig-actions">
-                <span class="btn btn-placeholder gig-tix" aria-disabled="true">Tickets coming soon</span>
+                <a class="btn btn-buy gig-tix" href="https://www.bandsintown.com/t/1040865021?app_id=058fd24518baf942ef190187dc32fd1e&amp;came_from=267&amp;utm_medium=api&amp;utm_source=public_api&amp;utm_campaign=ticket" target="_blank" rel="noopener noreferrer" aria-label="Tickets for Grand Rapids, MI, Jan 16">Tickets</a>
+                <a class="gig-rsvp" href="https://www.bandsintown.com/e/1040865021?app_id=058fd24518baf942ef190187dc32fd1e&amp;came_from=267&amp;utm_medium=api&amp;utm_source=public_api&amp;utm_campaign=event&amp;trigger=rsvp_going" target="_blank" rel="noopener noreferrer" aria-label="RSVP for Grand Rapids, MI, Jan 16">RSVP</a>
               </div>
             </div>
           </li>
-          <li class="gig" data-show-date="2026-11-21" data-show-tz="America/New_York">
-            <p class="gig-date"><span class="gig-month">Nov</span> <span class="gig-day">21</span> <span class="gig-dow">Sat</span></p>
+          <li class="gig" data-show-date="2027-02-26" data-show-tz="America/New_York">
+            <p class="gig-date"><span class="gig-month">Feb</span> <span class="gig-day">26</span> <span class="gig-dow">Fri</span></p>
             <div class="gig-body">
-              <h3 class="gig-venue">Port Charlotte, FL</h3>
-              <p class="gig-city">Venue to be announced</p>
-              <p class="gig-when">Sat, Nov 21, 2026</p>
+              <h3 class="gig-venue">Galaxie Covington</h3>
+              <p class="gig-city">Covington, KY</p>
+              <p class="gig-lineup">Dirt Monkey</p>
+              <p class="gig-when">Fri, Feb 26, 2027 · 10:00 PM</p>
               <div class="gig-actions">
-                <span class="btn btn-placeholder gig-tix" aria-disabled="true">Tickets coming soon</span>
+                <a class="btn btn-buy gig-tix" href="https://www.bandsintown.com/t/1040727706?app_id=058fd24518baf942ef190187dc32fd1e&amp;came_from=267&amp;utm_medium=api&amp;utm_source=public_api&amp;utm_campaign=ticket" target="_blank" rel="noopener noreferrer" aria-label="Tickets for Covington, KY, Feb 26">Tickets</a>
+                <a class="gig-rsvp" href="https://www.bandsintown.com/e/1040727706?app_id=058fd24518baf942ef190187dc32fd1e&amp;came_from=267&amp;utm_medium=api&amp;utm_source=public_api&amp;utm_campaign=event&amp;trigger=rsvp_going" target="_blank" rel="noopener noreferrer" aria-label="RSVP for Covington, KY, Feb 26">RSVP</a>
               </div>
             </div>
           </li>
+          <li class="gig" data-show-date="2027-02-27" data-show-tz="America/New_York">
+            <p class="gig-date"><span class="gig-month">Feb</span> <span class="gig-day">27</span> <span class="gig-dow">Sat</span></p>
+            <div class="gig-body">
+              <h3 class="gig-venue">Galaxie Louisville</h3>
+              <p class="gig-city">Louisville, KY</p>
+              <p class="gig-lineup">Dirt Monkey</p>
+              <p class="gig-when">Sat, Feb 27, 2027 · 10:00 PM</p>
+              <div class="gig-actions">
+                <a class="btn btn-buy gig-tix" href="https://www.bandsintown.com/t/1040726593?app_id=058fd24518baf942ef190187dc32fd1e&amp;came_from=267&amp;utm_medium=api&amp;utm_source=public_api&amp;utm_campaign=ticket" target="_blank" rel="noopener noreferrer" aria-label="Tickets for Louisville, KY, Feb 27">Tickets</a>
+                <a class="gig-rsvp" href="https://www.bandsintown.com/e/1040726593?app_id=058fd24518baf942ef190187dc32fd1e&amp;came_from=267&amp;utm_medium=api&amp;utm_source=public_api&amp;utm_campaign=event&amp;trigger=rsvp_going" target="_blank" rel="noopener noreferrer" aria-label="RSVP for Louisville, KY, Feb 27">RSVP</a>
+              </div>
+            </div>
+          </li>
+          <!-- BANDSINTOWN:END -->
         </ol>
         <p class="shows-empty" data-shows-empty hidden>New dates coming soon. Join the email list to hear first.</p>
         <p class="gigs-source" data-bit-status role="status" aria-live="polite"></p>
