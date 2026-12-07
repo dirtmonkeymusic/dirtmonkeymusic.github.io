@@ -12,6 +12,8 @@ where `<Plugin>` is the plugin's exact, case-sensitive product name (for example
 - `latest`: same value as `version`. Newer plugin builds read `latest`, older ones read
   `version`, so always set both to the same number.
 - `url`: where the update button sends people (https).
+  The free plugins (Dip, Frequalizer, Meter) use `https://license.dirtmonkey.music/v1/free/update?p=<plugin>`,
+  which downloads the newest Mac or Windows installer straight away (Dec 7, 2026). Leave that url as it is.
 - `notes`: optional short text for the tooltip.
 
 To ship an update, bump `version` and `latest` (and `url`) in that plugin's file and push.
