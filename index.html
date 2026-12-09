@@ -53,7 +53,7 @@
 
     SITE MAP: each page is a folder with an index.html inside.
       /            This page, the launch page. The logo, the countdown
-                   (js/countdown.js), the Black Friday bundle banner, the SKWISH
+                   (js/countdown.js), the merch banner (banana bags), the SKWISH
                    out-now card, the Lost Lands 2026 set, the Get the Dirt Monkey App section
                    card, the general Laylo signup, Skwish Pong
                    (js/pong.js), then the Merch and Shows buttons.
@@ -114,12 +114,28 @@
       </div>
 
       <!--
-        BLACK FRIDAY BUNDLE: text banner + Shop the bundle, to the Bass Threads store.
-        No price or discount. Styles: .home-bf-banner in css/styles.css.
+        MERCH BANNER: two product photos (assets/merch/) + text + Shop button, to the banana bag on the Bass Threads store.
+        No price. Styles: .home-merch-banner in css/styles.css.
       -->
-      <aside class="home-bf-banner" data-bf-banner aria-label="Black Friday Bundle: bucket hat, pashmina + a mystery item">
-        <p class="home-bf-copy">Black Friday Bundle: bucket hat, pashmina + a mystery item</p>
-        <a class="home-cta home-cta-bundle" href="https://dirtmonkey.bassthreadsmerch.com/" target="_blank" rel="noopener">Shop the bundle</a>
+      <aside class="home-merch-banner" data-merch-banner aria-label="Just in: Dirt Monkey plush banana crossbody bags">
+        <div class="home-merch-pics">
+          <a class="home-merch-pic" href="https://dirtmonkey.bassthreadsmerch.com/product/dirt-monkey-plush-banana-crossbody-bag/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <picture>
+              <source type="image/webp" srcset="/assets/merch/banana-bag-worn-360.webp">
+              <img src="/assets/merch/banana-bag-worn-360.jpg" alt="" width="360" height="360" decoding="async">
+            </picture>
+          </a>
+          <a class="home-merch-pic" href="https://dirtmonkey.bassthreadsmerch.com/product/dirt-monkey-plush-banana-crossbody-bag/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <picture>
+              <source type="image/webp" srcset="/assets/merch/banana-bag-logo-360.webp">
+              <img src="/assets/merch/banana-bag-logo-360.jpg" alt="" width="360" height="360" decoding="async">
+            </picture>
+          </a>
+        </div>
+        <div class="home-merch-body">
+          <p class="home-merch-copy">Just in: Dirt Monkey plush banana crossbody bags 🍌</p>
+          <a class="home-cta home-cta-bundle" href="https://dirtmonkey.bassthreadsmerch.com/product/dirt-monkey-plush-banana-crossbody-bag/" target="_blank" rel="noopener">Grab a banana bag</a>
+        </div>
       </aside>
 
       <!--
