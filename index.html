@@ -114,12 +114,28 @@
       </div>
 
       <!--
-        MERCH BANNER: text banner + Shop button, to the banana bag on the Bass Threads store.
+        MERCH BANNER: two product photos (assets/merch/) + text + Shop button, to the banana bag on the Bass Threads store.
         No price. Styles: .home-merch-banner in css/styles.css.
       -->
       <aside class="home-merch-banner" data-merch-banner aria-label="Just in: Dirt Monkey plush banana crossbody bags">
-        <p class="home-merch-copy">Just in: Dirt Monkey plush banana crossbody bags 🍌</p>
-        <a class="home-cta home-cta-bundle" href="https://dirtmonkey.bassthreadsmerch.com/product/dirt-monkey-plush-banana-crossbody-bag/" target="_blank" rel="noopener">Grab a banana bag</a>
+        <div class="home-merch-pics">
+          <a class="home-merch-pic" href="https://dirtmonkey.bassthreadsmerch.com/product/dirt-monkey-plush-banana-crossbody-bag/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <picture>
+              <source type="image/webp" srcset="/assets/merch/banana-bag-worn-360.webp">
+              <img src="/assets/merch/banana-bag-worn-360.jpg" alt="" width="360" height="360" decoding="async">
+            </picture>
+          </a>
+          <a class="home-merch-pic" href="https://dirtmonkey.bassthreadsmerch.com/product/dirt-monkey-plush-banana-crossbody-bag/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <picture>
+              <source type="image/webp" srcset="/assets/merch/banana-bag-logo-360.webp">
+              <img src="/assets/merch/banana-bag-logo-360.jpg" alt="" width="360" height="360" decoding="async">
+            </picture>
+          </a>
+        </div>
+        <div class="home-merch-body">
+          <p class="home-merch-copy">Just in: Dirt Monkey plush banana crossbody bags 🍌</p>
+          <a class="home-cta home-cta-bundle" href="https://dirtmonkey.bassthreadsmerch.com/product/dirt-monkey-plush-banana-crossbody-bag/" target="_blank" rel="noopener">Grab a banana bag</a>
+        </div>
       </aside>
 
       <!--
