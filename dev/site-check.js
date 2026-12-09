@@ -245,7 +245,7 @@ async function open(b, url, viewport) {
     });
     ok("home: signup is a general news signup with the minimal Laylo embed", su2.title === "Get the news first" && su2.sub === "Drop your email for news and releases." && JSON.stringify(su2.src) === JSON.stringify(["https://embed.laylo.com/?dropId=01b4e6e5-95f4-49a2-90f8-6c67811d9a8c&color=3dfff2&minimal=true&theme=dark&customTitle=&background=transparent&emailPlusSms=false"]) && su2.clip === "hidden" && su2.legal === "By submitting my information, I agree to receive recurring automated messages to the contact information provided and to Laylo's Terms of Service, Cookie Policy and Privacy Policy. Msg & data rates may apply. Reply STOP to cancel." && /JetBrains Mono/.test(su2.font), su2);
     const bf = await p.evaluate(() => {
-      const el = document.querySelector("[data-bf-banner]");
+      const el = document.querySelector("[data-merch-banner]");
       const a = el && el.querySelector("a");
       const img = el && el.querySelector("img");
       const text = el ? el.innerText.replace(/\s+/g, " ").trim() : "";
@@ -257,7 +257,7 @@ async function open(b, url, viewport) {
         hasPrice: /\$|%|discount/i.test(text)
       };
     });
-    ok("home: Black Friday bundle banner", bf.text.includes("Black Friday Bundle: bucket hat, pashmina + a mystery item") && bf.text.includes("Shop the bundle") && bf.href === "https://dirtmonkey.bassthreadsmerch.com/" && bf.label === "Black Friday Bundle: bucket hat, pashmina + a mystery item" && !bf.hasPrice, bf);
+    ok("home: banana bag merch banner", bf.text.includes("Just in: Dirt Monkey plush banana crossbody bags") && bf.text.includes("Grab a banana bag") && bf.href === "https://dirtmonkey.bassthreadsmerch.com/product/dirt-monkey-plush-banana-crossbody-bag/" && bf.label === "Just in: Dirt Monkey plush banana crossbody bags" && !bf.hasPrice, bf);
     const skwish = await p.evaluate(() => {
       const card = document.querySelector(".home-skwish");
       const cta = card && card.querySelector(".home-skwish-actions a");
