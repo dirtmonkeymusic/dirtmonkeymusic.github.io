@@ -88,7 +88,7 @@ function show(data) {
   $("soon").hidden = !!list.length; $("downloads").hidden = !list.length; $("downloads").innerHTML = "";
   for (const d of list) {
     const li = document.createElement("li"); li.className = "suite-card member-item";
-    const h = document.createElement("h2"); h.className = "member-name"; h.textContent = d.name + (d.version ? " " + d.version : ""); li.append(h);
+    const h = document.createElement("h2"); h.className = "member-name"; h.textContent = (d.label || d.name) + (d.version ? " " + d.version : ""); li.append(h);
     if (d.note) { const n = document.createElement("p"); n.className = "member-note"; n.textContent = d.note; li.append(n); }
     const row = document.createElement("div"); row.className = "beta-buttons"; li.append(row);
     for (const [k, label] of [["mac", "Mac"], ["pc", "PC"]]) if (d[k]) {
@@ -121,7 +121,7 @@ $("lock").addEventListener("submit", (e) => {
 $("forget").addEventListener("click", () => { localStorage.removeItem(STORE); $("forgetrow").hidden = true; });
 // Local previews: ?preview (unlocked sample list, fake data) or ?preview=locked
 if (q.get("preview") === "locked") { $("key").value = "FAKE-GOLDEN-KEY-not-a-real-key"; $("remember").checked = true; }
-else if (q.has("preview")) { localStorage.setItem(STORE, "FAKE"); show({ downloads: ["Slammer 1.0.2", "Updown 0.2.2", "Punch 1.0.5", "Dip 0.1.5", "Frequalizer 0.3.3", "Dub-It 0.1.1", "Spaces 0.1.5", "Fizz 0.2.1", "Meter 1.0.2"].map((s) => { const i = s.lastIndexOf(" "); return { name: s.slice(0, i), version: s.slice(i + 1), mac: "#", pc: "#" }; }) }); localStorage.removeItem(STORE); $("forgetrow").hidden = false; }
+else if (q.has("preview")) { localStorage.setItem(STORE, "FAKE"); show({ downloads: [{ name: "Dirt Monkey Suite", label: "Wonk Lab Suite", version: "2026.12.09.2", mac: "#", pc: "#" }].concat(["Slammer 1.0.2", "Updown 0.2.2", "Punch 1.0.5", "Dip 0.1.5", "Frequalizer 0.3.3", "Dub-It 0.1.1", "Spaces 0.1.5", "Fizz 0.2.1", "Meter 1.0.2"].map((s) => { const i = s.lastIndexOf(" "); return { name: s.slice(0, i), version: s.slice(i + 1), mac: "#", pc: "#" }; })) }); localStorage.removeItem(STORE); $("forgetrow").hidden = false; }
 else if (localStorage.getItem(STORE)) unlock(localStorage.getItem(STORE), true);
 </script>
 </body>
