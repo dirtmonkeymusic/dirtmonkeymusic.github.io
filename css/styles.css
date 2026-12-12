@@ -1948,6 +1948,11 @@ h2,
   line-height: 1.4;
 }
 
+.home-wonklab-meta a {
+  color: var(--cyan);
+  text-underline-offset: 3px;
+}
+
 .home-cta-wonklab { --accent: var(--cyan); --glow: rgba(61, 255, 242, 0.4); }
 
 .home-wonklab .home-cta-wonklab {
