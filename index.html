@@ -54,10 +54,10 @@
     SITE MAP: each page is a folder with an index.html inside.
       /            This page, the launch page. The logo, the countdown
                    (js/countdown.js), the merch banner (banana bags), the SKWISH
-                   out-now card, the Lost Lands 2026 set, the Get the Dirt Monkey App section
+                   out-now card, the Lost Lands 2026 set, the Wonk Lab card, the Get the Dirt Monkey App section
                    card, the general Laylo signup, Skwish Pong
                    (js/pong.js), then the Merch and Shows buttons.
-      /plugins/    Retired: redirects home (at the reveal, point it at thewonklab.com).
+      /plugins/    Retired: redirects to https://thewonklab.com/.
       /music/      Albums and releases.
       /shows/      Tour dates.
       /merch/      Merch cards from the Bass Threads store (js/merch.js). Not
@@ -172,6 +172,24 @@
       </section>
 
       <!--
+        WONK LAB: card linking to https://thewonklab.com (Dirt Monkey's plugin and sound lab).
+        Copy works before and after the Dec 15 store launch. Logo files in assets/wonklab/.
+        Styles: .home-wonklab in css/styles.css.
+      -->
+      <section class="home-wonklab" aria-labelledby="home-wonklab-title">
+        <p class="home-wonklab-kicker">Plugins + sounds</p>
+        <h2 id="home-wonklab-title" class="home-wonklab-title">
+          <picture>
+            <source type="image/webp" srcset="/assets/wonklab/wonklab-logo-400.webp 400w, /assets/wonklab/wonklab-logo-800.webp 800w" sizes="(max-width: 720px) 260px, 340px">
+            <img src="/assets/wonklab/wonklab-logo-400.png" alt="" width="400" height="181" loading="lazy" decoding="async">
+          </picture>
+          <span class="visually-hidden">Wonk Lab</span>
+        </h2>
+        <p class="home-wonklab-meta">My plugins, synths, sample packs, and sound design, all in one lab. Grab 3 free plugins to start.</p>
+        <a class="home-cta home-cta-wonklab" href="https://thewonklab.com/" target="_blank" rel="noopener">Enter the Wonk Lab</a>
+      </section>
+
+      <!--
         GENERAL SIGNUP: big neon headline + Laylo embed for the
         "Dirt Monkey Website" Drop (dropId 01b4e6e5-95f4-49a2-90f8-6c67811d9a8c),
         the same Drop as /signup/. js/laylo-drop.js starts the frame.
@@ -267,6 +285,7 @@
         <li><a href="https://www.instagram.com/dirtmonkeymusic/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
         <li><a href="https://www.youtube.com/@dirtmonkeymusic" target="_blank" rel="noopener noreferrer">YouTube</a></li>
         <li><a href="https://dirtmonkey.bandcamp.com" target="_blank" rel="noopener noreferrer">Bandcamp</a></li>
+        <li><a href="https://thewonklab.com/" target="_blank" rel="noopener">Wonk Lab</a></li>
         <!-- EDIT: 19K link. This goes to the 19K SoundCloud page. Swap the address if you want a different one. -->
         <li><a href="https://soundcloud.com/19ksounds" target="_blank" rel="noopener noreferrer">19K</a></li>
         <li><a href="/privacy/">Privacy</a></li>
