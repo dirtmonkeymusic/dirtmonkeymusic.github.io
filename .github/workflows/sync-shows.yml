@@ -1,0 +1,40 @@
+# Keeps the dates written in shows/index.html the same as Bandsintown.
+# (The page also loads them live in the browser; see js/shows.js.)
+# Runs every 3 hours, and on demand from the Actions tab ("Run workflow").
+# It commits only when a date, venue or ticket link changed.
+name: Sync shows from Bandsintown
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-shows
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fetch Bandsintown dates
+        run: node .github/scripts/sync-shows.mjs
+      - name: Commit if anything changed
+        run: |
+          if git diff --quiet -- shows/index.html; then
+            echo "Shows already match Bandsintown."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add shows/index.html
+          git commit -m "Shows: sync dates from Bandsintown"
+          git push
